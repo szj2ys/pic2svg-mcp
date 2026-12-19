@@ -1,4 +1,6 @@
 # Pic2svg MCP server and Node client
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-szj2ys-pic2svg-mcp-865278d0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-szj2ys-pic2svg-mcp-865278d0)
+
 
 Turn a local raster image into SVG filled paths through the [Pic2svg](https://pic2svg.com/) HTTP API. This repository contains a dependency-free Node client, command-line tool and stdio Model Context Protocol server. It is useful for tracing logos, icons and flat illustrations in scripts or agent workflows.
 
